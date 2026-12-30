@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:52+00:00",
+ "updated": "2026-12-30T09:42+00:00",
  "jobs": [
   {
    "title": "Community Specialist (Support & Social Media) - Remote",
@@ -15,6 +15,24 @@
    "india_eligible": "yes",
    "skills": [],
    "score": 65
+  },
+  {
+   "title": "Community Manager",
+   "company": "Keeper Security",
+   "location": "USA Only",
+   "url": "https://weworkremotely.com/remote-jobs/keeper-security-community-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "source": "WeWorkRemotely",
+   "posted": "Wed, 30 De",
+   "text": "Headquarters: Remote, US Keeper Security is hiring a creative, strategic Community Manager to strengthen Keeper\u2019s presence across social media, community forums, our company website, online review platforms and other related channels. This role will help shape how people experience Keeper as a company, building authentic connections with the public, customers, partners, employees and prospects. Th",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_fit": "unknown",
+   "india_eligible": "no",
+   "skills": [
+    "advocacy",
+    "b2b"
+   ],
+   "score": 45
   }
  ]
 }
